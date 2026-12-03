@@ -1,6 +1,6 @@
 {
  "checked": "16–17 октября 2026",
- "updated": "02.12.2026, 03:19",
+ "updated": "03.12.2026, 08:34",
  "updateNote": "Kufar проверен. Подходящих объявлений вне основного списка: бампер — 0; парктроники — 0; стекло — 0, снято из списка 1. Польша (Otomoto): парктроники — 0, снято из списка 1; стекло — 1.",
  "vin": {
   "source": "VIN из техпаспорта, каталог Toyota для Европы (partsouq), проверено 17.10.2026",
@@ -529,7 +529,7 @@
    "count": 5
   },
   "kufar": {
-   "updated": "02.12.2026, 03:19",
+   "updated": "03.12.2026, 08:34",
    "ok": true,
    "count": 0
   }
@@ -744,7 +744,7 @@
     "sayPl": "Dzień dobry! Czy to oryginalny czujnik Toyota 89341-42060 do RAV4 2016–2018? Czy jest dostępny?",
     "link": "https://allegro.pl/produkt/toyota-corolla-land-cruiser-czujnik-parkowania-gray-1g3-89341-42060-b2-oe-4df48b92-af34-4f51-a379-c65d7ef51742?offerId=18806927727",
     "top": 15,
-    "price": 597,
+    "price": 598,
     "shipping": 8,
     "checked": "12 ноября 2026",
     "phones": []
@@ -845,12 +845,12 @@
   "fresh": [],
   "sources": {
    "kufar": {
-    "updated": "02.12.2026, 03:19",
+    "updated": "03.12.2026, 08:34",
     "ok": true,
     "count": 0
    },
    "otomoto": {
-    "updated": "02.12.2026, 03:19",
+    "updated": "03.12.2026, 08:34",
     "ok": true,
     "count": 0
    }
@@ -1065,7 +1065,7 @@
     "seller": "Otomoto — фирма",
     "what": "TOYOTA RAV4 IV SZYBA CZOŁOWA",
     "pricePln": 414,
-    "price": 307,
+    "price": 308,
     "phones": [],
     "link": "https://www.otomoto.pl/czesci/oferta/toyota-rav4-iv-szyba-czolowa-ID6HAaow.html",
     "found": "07.11",
@@ -1080,12 +1080,12 @@
   ],
   "sources": {
    "kufar": {
-    "updated": "02.12.2026, 03:19",
+    "updated": "03.12.2026, 08:34",
     "ok": true,
     "count": 0
    },
    "otomoto": {
-    "updated": "02.12.2026, 03:19",
+    "updated": "03.12.2026, 08:34",
     "ok": true,
     "count": 1
    }
@@ -1094,8 +1094,8 @@
   "tipPl": "Стекло из Польши не выгодно: новое под камеру для RAV4 2016–2018 на Allegro — от 690 zł (≈525 BYN) плюс доставка, а в Минске — от 180 BYN. Да и везти его (1,5 метра, 15 кг) неудобно. Берём в Минске. Если в Польше появится дешёвое — оно само появится здесь."
  },
  "plnRate": {
-  "byn": 0.7413,
-  "date": "02.12.2026",
+  "byn": 0.7428,
+  "date": "03.12.2026",
   "source": "НБРБ"
  }
 }
