@@ -1,6 +1,6 @@
 {
  "checked": "16–17 октября 2026",
- "updated": "30.12.2026, 16:08",
+ "updated": "31.12.2026, 16:27",
  "updateNote": "Kufar не ответил. Польша (Otomoto): парктроники — 0, снято из списка 1; стекло — 1.",
  "vin": {
   "source": "VIN из техпаспорта, каталог Toyota для Европы (partsouq), проверено 17.10.2026",
@@ -531,7 +531,7 @@
    "count": 5
   },
   "kufar": {
-   "updated": "30.12.2026, 16:08",
+   "updated": "31.12.2026, 16:27",
    "ok": false,
    "count": 0
   }
@@ -746,7 +746,7 @@
     "sayPl": "Dzień dobry! Czy to oryginalny czujnik Toyota 89341-42060 do RAV4 2016–2018? Czy jest dostępny?",
     "link": "https://allegro.pl/produkt/toyota-corolla-land-cruiser-czujnik-parkowania-gray-1g3-89341-42060-b2-oe-4df48b92-af34-4f51-a379-c65d7ef51742?offerId=18806927727",
     "top": 15,
-    "price": 584,
+    "price": 583,
     "shipping": 8,
     "checked": "12 ноября 2026",
     "phones": []
@@ -769,7 +769,7 @@
     "sayPl": "Dzień dobry! Czy to oryginalny czujnik Toyota 89341-42060 do RAV4 2016–2018? Czy jest dostępny?",
     "link": "https://allegro.pl/produkt/czujnik-parkowania-toyota-8934142060c0-2268e507-dfec-46da-9e40-9811fb2e9866?offerId=19079186464",
     "top": 14,
-    "price": 283,
+    "price": 282,
     "shipping": 8,
     "checked": "12 ноября 2026",
     "phones": []
@@ -793,7 +793,7 @@
     "sayPl": "Dzień dobry! Czy to oryginalny czujnik Toyota 89341-42060 do RAV4 2016–2018? Czy jest dostępny?",
     "link": "https://allegro.pl/produkt/przedni-czujnik-parkowania-toyota-rav-4-zderzak-przod-pdc-z-ramka-aec4049c-2537-4064-a089-012d9c61c780?offerId=18691334752",
     "top": 13,
-    "price": 268,
+    "price": 267,
     "shipping": 8,
     "checked": "12 ноября 2026",
     "phones": []
@@ -837,8 +837,8 @@
     "sayPl": "Dzień dobry! Czy czujnik ma numer 89341-42060? Jaki ma kolor? Czy jest sprawny i z jakiego auta (rocznik)?",
     "link": "https://www.olx.pl/d/oferta/czujnik-pdc-toyota-rav4-przod-tyl-wiazka-czyjniki-parkowania-CID5-ID19lH1f.html",
     "top": 11,
-    "price": 73,
-    "shipping": 11,
+    "price": 72,
+    "shipping": 10,
     "checked": "12 ноября 2026",
     "phones": [],
     "gone": "16.11"
@@ -847,12 +847,12 @@
   "fresh": [],
   "sources": {
    "kufar": {
-    "updated": "30.12.2026, 16:08",
+    "updated": "31.12.2026, 16:27",
     "ok": false,
     "count": 0
    },
    "otomoto": {
-    "updated": "30.12.2026, 16:08",
+    "updated": "31.12.2026, 16:27",
     "ok": true,
     "count": 0
    }
@@ -1082,12 +1082,12 @@
   ],
   "sources": {
    "kufar": {
-    "updated": "30.12.2026, 16:08",
+    "updated": "31.12.2026, 16:27",
     "ok": false,
     "count": 0
    },
    "otomoto": {
-    "updated": "30.12.2026, 16:08",
+    "updated": "31.12.2026, 16:27",
     "ok": true,
     "count": 1
    }
@@ -1096,8 +1096,8 @@
   "tipPl": "Стекло из Польши не выгодно: новое под камеру для RAV4 2016–2018 на Allegro — от 690 zł (≈525 BYN) плюс доставка, а в Минске — от 180 BYN. Да и везти его (1,5 метра, 15 кг) неудобно. Берём в Минске. Если в Польше появится дешёвое — оно само появится здесь."
  },
  "plnRate": {
-  "byn": 0.7256,
-  "date": "30.12.2026",
+  "byn": 0.724,
+  "date": "31.12.2026",
   "source": "НБРБ"
  }
 }
